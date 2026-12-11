@@ -1,0 +1,189 @@
+{
+  "id": "world",
+  "title": {
+    "en": "Around the World",
+    "zh": "環遊世界",
+    "ja": "せかいりょこう"
+  },
+  "icon": "🌍",
+  "color": "#7FD9C4",
+  "motif": "clouds",
+  "scene": "art/scenes/world.svg",
+  "langs": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "taipei101",
+      "a": {
+        "type": "image",
+        "src": "art/world/taipei101.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/taipei101.svg"
+      },
+      "say": {
+        "en": "Taipei 101!",
+        "zh": "台北101！",
+        "ja": "タイペイ いちまるいち！"
+      },
+      "level": 1
+    },
+    {
+      "id": "fuji",
+      "a": {
+        "type": "image",
+        "src": "art/world/fuji.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/fuji.svg"
+      },
+      "say": {
+        "en": "Mount Fuji!",
+        "zh": "富士山！",
+        "ja": "ふじさん！"
+      },
+      "level": 1
+    },
+    {
+      "id": "greatwall",
+      "a": {
+        "type": "image",
+        "src": "art/world/greatwall.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/greatwall.svg"
+      },
+      "say": {
+        "en": "Great Wall!",
+        "zh": "長城！",
+        "ja": "ばんりのちょうじょう！"
+      },
+      "level": 1
+    },
+    {
+      "id": "pyramids",
+      "a": {
+        "type": "image",
+        "src": "art/world/pyramids.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/pyramids.svg"
+      },
+      "say": {
+        "en": "Pyramids!",
+        "zh": "金字塔！",
+        "ja": "ピラミッド！"
+      },
+      "level": 1
+    },
+    {
+      "id": "eiffel",
+      "a": {
+        "type": "image",
+        "src": "art/world/eiffel.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/eiffel.svg"
+      },
+      "say": {
+        "en": "Eiffel Tower!",
+        "zh": "艾菲爾鐵塔！",
+        "ja": "エッフェルとう！"
+      },
+      "level": 1
+    },
+    {
+      "id": "liberty",
+      "a": {
+        "type": "image",
+        "src": "art/world/liberty.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/liberty.svg"
+      },
+      "say": {
+        "en": "Statue of Liberty!",
+        "zh": "自由女神！",
+        "ja": "じゆうのめがみ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "bigben",
+      "a": {
+        "type": "image",
+        "src": "art/world/bigben.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/bigben.svg"
+      },
+      "say": {
+        "en": "Big Ben!",
+        "zh": "大笨鐘！",
+        "ja": "ビッグベン！"
+      },
+      "level": 2
+    },
+    {
+      "id": "operahouse",
+      "a": {
+        "type": "image",
+        "src": "art/world/operahouse.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/operahouse.svg"
+      },
+      "say": {
+        "en": "Sydney Opera House!",
+        "zh": "雪梨歌劇院！",
+        "ja": "シドニーのオペラハウス！"
+      },
+      "level": 2
+    },
+    {
+      "id": "pisa",
+      "a": {
+        "type": "image",
+        "src": "art/world/pisa.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/pisa.svg"
+      },
+      "say": {
+        "en": "Leaning Tower of Pisa!",
+        "zh": "比薩斜塔！",
+        "ja": "ピサのしゃとう！"
+      },
+      "level": 2
+    },
+    {
+      "id": "goldengate",
+      "a": {
+        "type": "image",
+        "src": "art/world/goldengate.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/world/goldengate.svg"
+      },
+      "say": {
+        "en": "Golden Gate Bridge!",
+        "zh": "金門大橋！",
+        "ja": "ゴールデンゲートブリッジ！"
+      },
+      "level": 2
+    }
+  ]
+}

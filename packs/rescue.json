@@ -1,0 +1,206 @@
+{
+  "id": "rescue",
+  "title": {
+    "en": "Rescue Team",
+    "zh": "救援小隊",
+    "ja": "レスキューたい"
+  },
+  "icon": "🚒",
+  "color": "#FF7A6B",
+  "motif": "stars",
+  "scene": "art/scenes/rescue.svg",
+  "langs": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "firetruck",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/firetruck.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/firetruck.svg"
+      },
+      "say": {
+        "en": "Fire truck!",
+        "zh": "消防車！",
+        "ja": "しょうぼうしゃ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "policecar",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/policecar.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/policecar.svg"
+      },
+      "say": {
+        "en": "Police car!",
+        "zh": "警車！",
+        "ja": "パトカー！"
+      },
+      "level": 1
+    },
+    {
+      "id": "ambulance",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/ambulance.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/ambulance.svg"
+      },
+      "say": {
+        "en": "Ambulance!",
+        "zh": "救護車！",
+        "ja": "きゅうきゅうしゃ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "helicopter",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/helicopter.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/helicopter.svg"
+      },
+      "say": {
+        "en": "Rescue helicopter!",
+        "zh": "救援直升機！",
+        "ja": "レスキューヘリ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "digger",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/digger.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/digger.svg"
+      },
+      "say": {
+        "en": "Digger!",
+        "zh": "挖土機！",
+        "ja": "ショベルカー！"
+      },
+      "level": 1
+    },
+    {
+      "id": "cone",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/cone.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/cone.svg"
+      },
+      "say": {
+        "en": "Traffic cone!",
+        "zh": "三角錐！",
+        "ja": "コーン！"
+      },
+      "level": 1
+    },
+    {
+      "id": "lifeboat",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/lifeboat.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/lifeboat.svg"
+      },
+      "say": {
+        "en": "Lifeboat!",
+        "zh": "救生艇！",
+        "ja": "きゅうめいボート！"
+      },
+      "level": 2
+    },
+    {
+      "id": "recyclingtruck",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/recyclingtruck.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/recyclingtruck.svg"
+      },
+      "say": {
+        "en": "Recycling truck!",
+        "zh": "資源回收車！",
+        "ja": "リサイクルしゃ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "towtruck",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/towtruck.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/towtruck.svg"
+      },
+      "say": {
+        "en": "Tow truck!",
+        "zh": "拖吊車！",
+        "ja": "レッカーしゃ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "streetsweeper",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/streetsweeper.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/streetsweeper.svg"
+      },
+      "say": {
+        "en": "Street sweeper!",
+        "zh": "掃街車！",
+        "ja": "ろめんせいそうしゃ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "firehose",
+      "a": {
+        "type": "image",
+        "src": "art/rescue/firehose.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/rescue/firehose.svg"
+      },
+      "say": {
+        "en": "Fire hose!",
+        "zh": "消防水帶！",
+        "ja": "しょうぼうホース！"
+      },
+      "level": 2
+    }
+  ]
+}

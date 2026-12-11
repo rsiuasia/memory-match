@@ -1,0 +1,541 @@
+{
+  "id": "letters",
+  "title": {
+    "en": "Letters",
+    "zh": "字母",
+    "ja": "アルファベット"
+  },
+  "icon": "🔤",
+  "color": "#B79CF2",
+  "motif": "stars",
+  "langs": [
+    "en"
+  ],
+  "items": [
+    {
+      "id": "a",
+      "a": {
+        "type": "letter",
+        "value": "A",
+        "say": {
+          "en": "A"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🍎",
+        "say": {
+          "en": "apple"
+        }
+      },
+      "say": {
+        "en": "A… apple!"
+      },
+      "level": 1
+    },
+    {
+      "id": "b",
+      "a": {
+        "type": "letter",
+        "value": "B",
+        "say": {
+          "en": "B"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🏀",
+        "say": {
+          "en": "ball"
+        }
+      },
+      "say": {
+        "en": "B… ball!"
+      },
+      "level": 1
+    },
+    {
+      "id": "c",
+      "a": {
+        "type": "letter",
+        "value": "C",
+        "say": {
+          "en": "C"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐱",
+        "say": {
+          "en": "cat"
+        }
+      },
+      "say": {
+        "en": "C… cat!"
+      },
+      "level": 1
+    },
+    {
+      "id": "d",
+      "a": {
+        "type": "letter",
+        "value": "D",
+        "say": {
+          "en": "D"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐶",
+        "say": {
+          "en": "dog"
+        }
+      },
+      "say": {
+        "en": "D… dog!"
+      },
+      "level": 1
+    },
+    {
+      "id": "e",
+      "a": {
+        "type": "letter",
+        "value": "E",
+        "say": {
+          "en": "E"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🥚",
+        "say": {
+          "en": "egg"
+        }
+      },
+      "say": {
+        "en": "E… egg!"
+      },
+      "level": 1
+    },
+    {
+      "id": "f",
+      "a": {
+        "type": "letter",
+        "value": "F",
+        "say": {
+          "en": "F"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐟",
+        "say": {
+          "en": "fish"
+        }
+      },
+      "say": {
+        "en": "F… fish!"
+      },
+      "level": 1
+    },
+    {
+      "id": "g",
+      "a": {
+        "type": "letter",
+        "value": "G",
+        "say": {
+          "en": "G"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🍇",
+        "say": {
+          "en": "grapes"
+        }
+      },
+      "say": {
+        "en": "G… grapes!"
+      },
+      "level": 2
+    },
+    {
+      "id": "h",
+      "a": {
+        "type": "letter",
+        "value": "H",
+        "say": {
+          "en": "H"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🎩",
+        "say": {
+          "en": "hat"
+        }
+      },
+      "say": {
+        "en": "H… hat!"
+      },
+      "level": 2
+    },
+    {
+      "id": "i",
+      "a": {
+        "type": "letter",
+        "value": "I",
+        "say": {
+          "en": "I"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🍦",
+        "say": {
+          "en": "ice cream"
+        }
+      },
+      "say": {
+        "en": "I… ice cream!"
+      },
+      "level": 2
+    },
+    {
+      "id": "j",
+      "a": {
+        "type": "letter",
+        "value": "J",
+        "say": {
+          "en": "J"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🧃",
+        "say": {
+          "en": "juice"
+        }
+      },
+      "say": {
+        "en": "J… juice!"
+      },
+      "level": 2
+    },
+    {
+      "id": "k",
+      "a": {
+        "type": "letter",
+        "value": "K",
+        "say": {
+          "en": "K"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🪁",
+        "say": {
+          "en": "kite"
+        }
+      },
+      "say": {
+        "en": "K… kite!"
+      },
+      "level": 2
+    },
+    {
+      "id": "l",
+      "a": {
+        "type": "letter",
+        "value": "L",
+        "say": {
+          "en": "L"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🦁",
+        "say": {
+          "en": "lion"
+        }
+      },
+      "say": {
+        "en": "L… lion!"
+      },
+      "level": 2
+    },
+    {
+      "id": "m",
+      "a": {
+        "type": "letter",
+        "value": "M",
+        "say": {
+          "en": "M"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🌙",
+        "say": {
+          "en": "moon"
+        }
+      },
+      "say": {
+        "en": "M… moon!"
+      },
+      "level": 2
+    },
+    {
+      "id": "n",
+      "a": {
+        "type": "letter",
+        "value": "N",
+        "say": {
+          "en": "N"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "👃",
+        "say": {
+          "en": "nose"
+        }
+      },
+      "say": {
+        "en": "N… nose!"
+      },
+      "level": 3
+    },
+    {
+      "id": "o",
+      "a": {
+        "type": "letter",
+        "value": "O",
+        "say": {
+          "en": "O"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐙",
+        "say": {
+          "en": "octopus"
+        }
+      },
+      "say": {
+        "en": "O… octopus!"
+      },
+      "level": 3
+    },
+    {
+      "id": "p",
+      "a": {
+        "type": "letter",
+        "value": "P",
+        "say": {
+          "en": "P"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐷",
+        "say": {
+          "en": "pig"
+        }
+      },
+      "say": {
+        "en": "P… pig!"
+      },
+      "level": 3
+    },
+    {
+      "id": "q",
+      "a": {
+        "type": "letter",
+        "value": "Q",
+        "say": {
+          "en": "Q"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "👸",
+        "say": {
+          "en": "queen"
+        }
+      },
+      "say": {
+        "en": "Q… queen!"
+      },
+      "level": 3
+    },
+    {
+      "id": "r",
+      "a": {
+        "type": "letter",
+        "value": "R",
+        "say": {
+          "en": "R"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🌈",
+        "say": {
+          "en": "rainbow"
+        }
+      },
+      "say": {
+        "en": "R… rainbow!"
+      },
+      "level": 3
+    },
+    {
+      "id": "s",
+      "a": {
+        "type": "letter",
+        "value": "S",
+        "say": {
+          "en": "S"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "☀️",
+        "say": {
+          "en": "sun"
+        }
+      },
+      "say": {
+        "en": "S… sun!"
+      },
+      "level": 3
+    },
+    {
+      "id": "t",
+      "a": {
+        "type": "letter",
+        "value": "T",
+        "say": {
+          "en": "T"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🌳",
+        "say": {
+          "en": "tree"
+        }
+      },
+      "say": {
+        "en": "T… tree!"
+      },
+      "level": 3
+    },
+    {
+      "id": "u",
+      "a": {
+        "type": "letter",
+        "value": "U",
+        "say": {
+          "en": "U"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "☂️",
+        "say": {
+          "en": "umbrella"
+        }
+      },
+      "say": {
+        "en": "U… umbrella!"
+      },
+      "level": 3
+    },
+    {
+      "id": "v",
+      "a": {
+        "type": "letter",
+        "value": "V",
+        "say": {
+          "en": "V"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🎻",
+        "say": {
+          "en": "violin"
+        }
+      },
+      "say": {
+        "en": "V… violin!"
+      },
+      "level": 3
+    },
+    {
+      "id": "w",
+      "a": {
+        "type": "letter",
+        "value": "W",
+        "say": {
+          "en": "W"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🍉",
+        "say": {
+          "en": "watermelon"
+        }
+      },
+      "say": {
+        "en": "W… watermelon!"
+      },
+      "level": 3
+    },
+    {
+      "id": "y",
+      "a": {
+        "type": "letter",
+        "value": "Y",
+        "say": {
+          "en": "Y"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🪀",
+        "say": {
+          "en": "yo-yo"
+        }
+      },
+      "say": {
+        "en": "Y… yo-yo!"
+      },
+      "level": 3
+    },
+    {
+      "id": "z",
+      "a": {
+        "type": "letter",
+        "value": "Z",
+        "say": {
+          "en": "Z"
+        }
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🦓",
+        "say": {
+          "en": "zebra"
+        }
+      },
+      "say": {
+        "en": "Z… zebra!"
+      },
+      "level": 3
+    }
+  ]
+}

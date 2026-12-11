@@ -1,0 +1,358 @@
+{
+  "id": "pictures",
+  "title": {
+    "en": "Pictures",
+    "zh": "圖片",
+    "ja": "えあわせ"
+  },
+  "icon": "🐶",
+  "color": "#FFB38A",
+  "motif": "clouds",
+  "langs": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "dog",
+      "a": {
+        "type": "emoji",
+        "value": "🐶"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐶"
+      },
+      "say": {
+        "en": "Dog!",
+        "zh": "狗！",
+        "ja": "いぬ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "cat",
+      "a": {
+        "type": "emoji",
+        "value": "🐱"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐱"
+      },
+      "say": {
+        "en": "Cat!",
+        "zh": "貓！",
+        "ja": "ねこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "rabbit",
+      "a": {
+        "type": "emoji",
+        "value": "🐰"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐰"
+      },
+      "say": {
+        "en": "Rabbit!",
+        "zh": "兔子！",
+        "ja": "うさぎ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "bear",
+      "a": {
+        "type": "emoji",
+        "value": "🐻"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐻"
+      },
+      "say": {
+        "en": "Bear!",
+        "zh": "熊！",
+        "ja": "くま！"
+      },
+      "level": 1
+    },
+    {
+      "id": "pig",
+      "a": {
+        "type": "emoji",
+        "value": "🐷"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐷"
+      },
+      "say": {
+        "en": "Pig!",
+        "zh": "豬！",
+        "ja": "ぶた！"
+      },
+      "level": 1
+    },
+    {
+      "id": "chick",
+      "a": {
+        "type": "emoji",
+        "value": "🐥"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐥"
+      },
+      "say": {
+        "en": "Chick!",
+        "zh": "小雞！",
+        "ja": "ひよこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "panda",
+      "a": {
+        "type": "emoji",
+        "value": "🐼"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐼"
+      },
+      "say": {
+        "en": "Panda!",
+        "zh": "熊貓！",
+        "ja": "パンダ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "cow",
+      "a": {
+        "type": "emoji",
+        "value": "🐮"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐮"
+      },
+      "say": {
+        "en": "Cow!",
+        "zh": "牛！",
+        "ja": "うし！"
+      },
+      "level": 2
+    },
+    {
+      "id": "frog",
+      "a": {
+        "type": "emoji",
+        "value": "🐸"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐸"
+      },
+      "say": {
+        "en": "Frog!",
+        "zh": "青蛙！",
+        "ja": "かえる！"
+      },
+      "level": 2
+    },
+    {
+      "id": "lion",
+      "a": {
+        "type": "emoji",
+        "value": "🦁"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🦁"
+      },
+      "say": {
+        "en": "Lion!",
+        "zh": "獅子！",
+        "ja": "ライオン！"
+      },
+      "level": 2
+    },
+    {
+      "id": "monkey",
+      "a": {
+        "type": "emoji",
+        "value": "🐵"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐵"
+      },
+      "say": {
+        "en": "Monkey!",
+        "zh": "猴子！",
+        "ja": "さる！"
+      },
+      "level": 2
+    },
+    {
+      "id": "fish",
+      "a": {
+        "type": "emoji",
+        "value": "🐟"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐟"
+      },
+      "say": {
+        "en": "Fish!",
+        "zh": "魚！",
+        "ja": "さかな！"
+      },
+      "level": 2
+    },
+    {
+      "id": "elephant",
+      "a": {
+        "type": "emoji",
+        "value": "🐘"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🐘"
+      },
+      "say": {
+        "en": "Elephant!",
+        "zh": "大象！",
+        "ja": "ぞう！"
+      },
+      "level": 3
+    },
+    {
+      "id": "apple",
+      "a": {
+        "type": "emoji",
+        "value": "🍎"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🍎"
+      },
+      "say": {
+        "en": "Apple!",
+        "zh": "蘋果！",
+        "ja": "りんご！"
+      },
+      "level": 3
+    },
+    {
+      "id": "banana",
+      "a": {
+        "type": "emoji",
+        "value": "🍌"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🍌"
+      },
+      "say": {
+        "en": "Banana!",
+        "zh": "香蕉！",
+        "ja": "バナナ！"
+      },
+      "level": 3
+    },
+    {
+      "id": "strawberry",
+      "a": {
+        "type": "emoji",
+        "value": "🍓"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🍓"
+      },
+      "say": {
+        "en": "Strawberry!",
+        "zh": "草莓！",
+        "ja": "いちご！"
+      },
+      "level": 3
+    },
+    {
+      "id": "car",
+      "a": {
+        "type": "emoji",
+        "value": "🚗"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🚗"
+      },
+      "say": {
+        "en": "Car!",
+        "zh": "汽車！",
+        "ja": "くるま！"
+      },
+      "level": 3
+    },
+    {
+      "id": "ball",
+      "a": {
+        "type": "emoji",
+        "value": "⚽"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "⚽"
+      },
+      "say": {
+        "en": "Ball!",
+        "zh": "球！",
+        "ja": "ボール！"
+      },
+      "level": 3
+    },
+    {
+      "id": "star",
+      "a": {
+        "type": "emoji",
+        "value": "⭐"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "⭐"
+      },
+      "say": {
+        "en": "Star!",
+        "zh": "星星！",
+        "ja": "ほし！"
+      },
+      "level": 3
+    },
+    {
+      "id": "flower",
+      "a": {
+        "type": "emoji",
+        "value": "🌸"
+      },
+      "b": {
+        "type": "emoji",
+        "value": "🌸"
+      },
+      "say": {
+        "en": "Flower!",
+        "zh": "花！",
+        "ja": "はな！"
+      },
+      "level": 3
+    }
+  ]
+}

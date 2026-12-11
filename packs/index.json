@@ -1,0 +1,12 @@
+{
+  "packs": [
+    "pictures.json",
+    "numbers.json",
+    "letters.json",
+    "dimsum.json",
+    "world.json",
+    "rescue.json",
+    "forest.json",
+    "fairytales.json"
+  ]
+}

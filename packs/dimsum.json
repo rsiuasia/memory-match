@@ -1,0 +1,487 @@
+{
+  "id": "dimsum",
+  "title": {
+    "en": "Dim Sum",
+    "zh": "點心",
+    "ja": "てんしん"
+  },
+  "icon": "🥟",
+  "color": "#FF9A3C",
+  "motif": "clouds",
+  "scene": "art/scenes/dimsum.svg",
+  "langs": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "hargow",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/hargow.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/hargow.svg"
+      },
+      "say": {
+        "en": "Shrimp dumpling!",
+        "zh": "蝦餃！",
+        "ja": "ハーガオ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "siumai",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/siumai.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/siumai.svg"
+      },
+      "say": {
+        "en": "Siu mai!",
+        "zh": "燒賣！",
+        "ja": "シューマイ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "charsiubao",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/charsiubao.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/charsiubao.svg"
+      },
+      "say": {
+        "en": "BBQ pork bun!",
+        "zh": "叉燒包！",
+        "ja": "チャーシューまん！"
+      },
+      "level": 1
+    },
+    {
+      "id": "xiaolongbao",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/xiaolongbao.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/xiaolongbao.svg"
+      },
+      "say": {
+        "en": "Soup dumpling!",
+        "zh": "小籠包！",
+        "ja": "ショーロンポー！"
+      },
+      "level": 1
+    },
+    {
+      "id": "eggtart",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/eggtart.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/eggtart.svg"
+      },
+      "say": {
+        "en": "Egg tart!",
+        "zh": "蛋塔！",
+        "ja": "エッグタルト！"
+      },
+      "level": 1
+    },
+    {
+      "id": "sesameball",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/sesameball.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/sesameball.svg"
+      },
+      "say": {
+        "en": "Sesame ball!",
+        "zh": "芝麻球！",
+        "ja": "ごまだんご！"
+      },
+      "level": 1
+    },
+    {
+      "id": "cheungfun",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/cheungfun.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/cheungfun.svg"
+      },
+      "say": {
+        "en": "Rice noodle roll!",
+        "zh": "腸粉！",
+        "ja": "ちょうふん！"
+      },
+      "level": 2
+    },
+    {
+      "id": "turnipcake",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/turnipcake.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/turnipcake.svg"
+      },
+      "say": {
+        "en": "Turnip cake!",
+        "zh": "蘿蔔糕！",
+        "ja": "だいこんもち！"
+      },
+      "level": 2
+    },
+    {
+      "id": "springroll",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/springroll.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/springroll.svg"
+      },
+      "say": {
+        "en": "Spring roll!",
+        "zh": "春捲！",
+        "ja": "はるまき！"
+      },
+      "level": 2
+    },
+    {
+      "id": "lomaigai",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/lomaigai.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/lomaigai.svg"
+      },
+      "say": {
+        "en": "Sticky rice!",
+        "zh": "糯米雞！",
+        "ja": "ちまき！"
+      },
+      "level": 2
+    },
+    {
+      "id": "custardbun",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/custardbun.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/custardbun.svg"
+      },
+      "say": {
+        "en": "Custard bun!",
+        "zh": "流沙包！",
+        "ja": "カスタードまん！"
+      },
+      "level": 2
+    },
+    {
+      "id": "malaigo",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/malaigo.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/dimsum/malaigo.svg"
+      },
+      "say": {
+        "en": "Sponge cake!",
+        "zh": "馬拉糕！",
+        "ja": "マーラーカオ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "hargow-word",
+      "group": "hargow",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/hargow.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Shrimp dumpling",
+          "zh": "蝦餃",
+          "ja": "ハーガオ"
+        }
+      },
+      "say": {
+        "en": "Shrimp dumpling!",
+        "zh": "蝦餃！",
+        "ja": "ハーガオ！"
+      },
+      "level": 3
+    },
+    {
+      "id": "siumai-word",
+      "group": "siumai",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/siumai.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Siu mai",
+          "zh": "燒賣",
+          "ja": "シューマイ"
+        }
+      },
+      "say": {
+        "en": "Siu mai!",
+        "zh": "燒賣！",
+        "ja": "シューマイ！"
+      },
+      "level": 3
+    },
+    {
+      "id": "charsiubao-word",
+      "group": "charsiubao",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/charsiubao.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "BBQ pork bun",
+          "zh": "叉燒包",
+          "ja": "チャーシューまん"
+        }
+      },
+      "say": {
+        "en": "BBQ pork bun!",
+        "zh": "叉燒包！",
+        "ja": "チャーシューまん！"
+      },
+      "level": 3
+    },
+    {
+      "id": "xiaolongbao-word",
+      "group": "xiaolongbao",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/xiaolongbao.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Soup dumpling",
+          "zh": "小籠包",
+          "ja": "ショーロンポー"
+        }
+      },
+      "say": {
+        "en": "Soup dumpling!",
+        "zh": "小籠包！",
+        "ja": "ショーロンポー！"
+      },
+      "level": 3
+    },
+    {
+      "id": "eggtart-word",
+      "group": "eggtart",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/eggtart.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Egg tart",
+          "zh": "蛋塔",
+          "ja": "エッグタルト"
+        }
+      },
+      "say": {
+        "en": "Egg tart!",
+        "zh": "蛋塔！",
+        "ja": "エッグタルト！"
+      },
+      "level": 3
+    },
+    {
+      "id": "sesameball-word",
+      "group": "sesameball",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/sesameball.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Sesame ball",
+          "zh": "芝麻球",
+          "ja": "ごまだんご"
+        }
+      },
+      "say": {
+        "en": "Sesame ball!",
+        "zh": "芝麻球！",
+        "ja": "ごまだんご！"
+      },
+      "level": 3
+    },
+    {
+      "id": "cheungfun-word",
+      "group": "cheungfun",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/cheungfun.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Rice noodle roll",
+          "zh": "腸粉",
+          "ja": "ちょうふん"
+        }
+      },
+      "say": {
+        "en": "Rice noodle roll!",
+        "zh": "腸粉！",
+        "ja": "ちょうふん！"
+      },
+      "level": 3
+    },
+    {
+      "id": "turnipcake-word",
+      "group": "turnipcake",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/turnipcake.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Turnip cake",
+          "zh": "蘿蔔糕",
+          "ja": "だいこんもち"
+        }
+      },
+      "say": {
+        "en": "Turnip cake!",
+        "zh": "蘿蔔糕！",
+        "ja": "だいこんもち！"
+      },
+      "level": 3
+    },
+    {
+      "id": "springroll-word",
+      "group": "springroll",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/springroll.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Spring roll",
+          "zh": "春捲",
+          "ja": "はるまき"
+        }
+      },
+      "say": {
+        "en": "Spring roll!",
+        "zh": "春捲！",
+        "ja": "はるまき！"
+      },
+      "level": 3
+    },
+    {
+      "id": "lomaigai-word",
+      "group": "lomaigai",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/lomaigai.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Sticky rice",
+          "zh": "糯米雞",
+          "ja": "ちまき"
+        }
+      },
+      "say": {
+        "en": "Sticky rice!",
+        "zh": "糯米雞！",
+        "ja": "ちまき！"
+      },
+      "level": 3
+    },
+    {
+      "id": "custardbun-word",
+      "group": "custardbun",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/custardbun.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Custard bun",
+          "zh": "流沙包",
+          "ja": "カスタードまん"
+        }
+      },
+      "say": {
+        "en": "Custard bun!",
+        "zh": "流沙包！",
+        "ja": "カスタードまん！"
+      },
+      "level": 3
+    },
+    {
+      "id": "malaigo-word",
+      "group": "malaigo",
+      "a": {
+        "type": "image",
+        "src": "art/dimsum/malaigo.svg"
+      },
+      "b": {
+        "type": "word",
+        "text": {
+          "en": "Sponge cake",
+          "zh": "馬拉糕",
+          "ja": "マーラーカオ"
+        }
+      },
+      "say": {
+        "en": "Sponge cake!",
+        "zh": "馬拉糕！",
+        "ja": "マーラーカオ！"
+      },
+      "level": 3
+    }
+  ]
+}

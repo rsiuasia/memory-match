@@ -1,0 +1,478 @@
+{
+  "id": "numbers",
+  "title": {
+    "en": "Numbers",
+    "zh": "數字",
+    "ja": "かず"
+  },
+  "icon": "🔢",
+  "color": "#FFC94A",
+  "motif": "stars",
+  "langs": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "n1",
+      "a": {
+        "type": "numeral",
+        "value": "1"
+      },
+      "b": {
+        "type": "dots",
+        "value": 1
+      },
+      "say": {
+        "en": "One!",
+        "zh": "一！",
+        "ja": "いち！"
+      },
+      "cheer": {
+        "en": "One! One dot!",
+        "zh": "一！一個點點！",
+        "ja": "いち！てんてん いちこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "n2",
+      "a": {
+        "type": "numeral",
+        "value": "2"
+      },
+      "b": {
+        "type": "dots",
+        "value": 2
+      },
+      "say": {
+        "en": "Two!",
+        "zh": "二！",
+        "ja": "に！"
+      },
+      "cheer": {
+        "en": "Two! Two dots!",
+        "zh": "二！二個點點！",
+        "ja": "に！てんてん にこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "n3",
+      "a": {
+        "type": "numeral",
+        "value": "3"
+      },
+      "b": {
+        "type": "dots",
+        "value": 3
+      },
+      "say": {
+        "en": "Three!",
+        "zh": "三！",
+        "ja": "さん！"
+      },
+      "cheer": {
+        "en": "Three! Three dots!",
+        "zh": "三！三個點點！",
+        "ja": "さん！てんてん さんこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "n4",
+      "a": {
+        "type": "numeral",
+        "value": "4"
+      },
+      "b": {
+        "type": "dots",
+        "value": 4
+      },
+      "say": {
+        "en": "Four!",
+        "zh": "四！",
+        "ja": "よん！"
+      },
+      "cheer": {
+        "en": "Four! Four dots!",
+        "zh": "四！四個點點！",
+        "ja": "よん！てんてん よんこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "n5",
+      "a": {
+        "type": "numeral",
+        "value": "5"
+      },
+      "b": {
+        "type": "dots",
+        "value": 5
+      },
+      "say": {
+        "en": "Five!",
+        "zh": "五！",
+        "ja": "ご！"
+      },
+      "cheer": {
+        "en": "Five! Five dots!",
+        "zh": "五！五個點點！",
+        "ja": "ご！てんてん ごこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "n6",
+      "a": {
+        "type": "numeral",
+        "value": "6"
+      },
+      "b": {
+        "type": "dots",
+        "value": 6
+      },
+      "say": {
+        "en": "Six!",
+        "zh": "六！",
+        "ja": "ろく！"
+      },
+      "cheer": {
+        "en": "Six! Six dots!",
+        "zh": "六！六個點點！",
+        "ja": "ろく！てんてん ろくこ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "n7",
+      "a": {
+        "type": "numeral",
+        "value": "7"
+      },
+      "b": {
+        "type": "dots",
+        "value": 7
+      },
+      "say": {
+        "en": "Seven!",
+        "zh": "七！",
+        "ja": "なな！"
+      },
+      "cheer": {
+        "en": "Seven! Seven dots!",
+        "zh": "七！七個點點！",
+        "ja": "なな！てんてん ななこ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "n8",
+      "a": {
+        "type": "numeral",
+        "value": "8"
+      },
+      "b": {
+        "type": "dots",
+        "value": 8
+      },
+      "say": {
+        "en": "Eight!",
+        "zh": "八！",
+        "ja": "はち！"
+      },
+      "cheer": {
+        "en": "Eight! Eight dots!",
+        "zh": "八！八個點點！",
+        "ja": "はち！てんてん はちこ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "n9",
+      "a": {
+        "type": "numeral",
+        "value": "9"
+      },
+      "b": {
+        "type": "dots",
+        "value": 9
+      },
+      "say": {
+        "en": "Nine!",
+        "zh": "九！",
+        "ja": "きゅう！"
+      },
+      "cheer": {
+        "en": "Nine! Nine dots!",
+        "zh": "九！九個點點！",
+        "ja": "きゅう！てんてん きゅうこ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "n10",
+      "a": {
+        "type": "numeral",
+        "value": "10"
+      },
+      "b": {
+        "type": "dots",
+        "value": 10
+      },
+      "say": {
+        "en": "Ten!",
+        "zh": "十！",
+        "ja": "じゅう！"
+      },
+      "cheer": {
+        "en": "Ten! Ten dots!",
+        "zh": "十！十個點點！",
+        "ja": "じゅう！てんてん じゅうこ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "n1-han",
+      "group": "n1",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "1",
+        "show": {
+          "zh": "一"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 1
+      },
+      "say": {
+        "en": "One!",
+        "zh": "一！",
+        "ja": "いち！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n2-han",
+      "group": "n2",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "2",
+        "show": {
+          "zh": "二"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 2
+      },
+      "say": {
+        "en": "Two!",
+        "zh": "二！",
+        "ja": "に！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n3-han",
+      "group": "n3",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "3",
+        "show": {
+          "zh": "三"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 3
+      },
+      "say": {
+        "en": "Three!",
+        "zh": "三！",
+        "ja": "さん！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n4-han",
+      "group": "n4",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "4",
+        "show": {
+          "zh": "四"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 4
+      },
+      "say": {
+        "en": "Four!",
+        "zh": "四！",
+        "ja": "よん！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n5-han",
+      "group": "n5",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "5",
+        "show": {
+          "zh": "五"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 5
+      },
+      "say": {
+        "en": "Five!",
+        "zh": "五！",
+        "ja": "ご！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n6-han",
+      "group": "n6",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "6",
+        "show": {
+          "zh": "六"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 6
+      },
+      "say": {
+        "en": "Six!",
+        "zh": "六！",
+        "ja": "ろく！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n7-han",
+      "group": "n7",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "7",
+        "show": {
+          "zh": "七"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 7
+      },
+      "say": {
+        "en": "Seven!",
+        "zh": "七！",
+        "ja": "なな！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n8-han",
+      "group": "n8",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "8",
+        "show": {
+          "zh": "八"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 8
+      },
+      "say": {
+        "en": "Eight!",
+        "zh": "八！",
+        "ja": "はち！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n9-han",
+      "group": "n9",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "9",
+        "show": {
+          "zh": "九"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 9
+      },
+      "say": {
+        "en": "Nine!",
+        "zh": "九！",
+        "ja": "きゅう！"
+      },
+      "level": 3
+    },
+    {
+      "id": "n10-han",
+      "group": "n10",
+      "langs": [
+        "zh"
+      ],
+      "a": {
+        "type": "numeral",
+        "value": "10",
+        "show": {
+          "zh": "十"
+        }
+      },
+      "b": {
+        "type": "dots",
+        "value": 10
+      },
+      "say": {
+        "en": "Ten!",
+        "zh": "十！",
+        "ja": "じゅう！"
+      },
+      "level": 3
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "forest",
+  "title": {
+    "en": "Forest Friends",
+    "zh": "森林好朋友",
+    "ja": "もりのなかま"
+  },
+  "icon": "🌳",
+  "color": "#7DBE6A",
+  "motif": "leaves",
+  "scene": "art/scenes/forest.svg",
+  "langs": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "hedgehog",
+      "a": {
+        "type": "image",
+        "src": "art/forest/hedgehog.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/hedgehog.svg"
+      },
+      "say": {
+        "en": "Hedgehog!",
+        "zh": "刺蝟！",
+        "ja": "はりねずみ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "owl",
+      "a": {
+        "type": "image",
+        "src": "art/forest/owl.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/owl.svg"
+      },
+      "say": {
+        "en": "Owl!",
+        "zh": "貓頭鷹！",
+        "ja": "ふくろう！"
+      },
+      "level": 1
+    },
+    {
+      "id": "fox",
+      "a": {
+        "type": "image",
+        "src": "art/forest/fox.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/fox.svg"
+      },
+      "say": {
+        "en": "Fox!",
+        "zh": "狐狸！",
+        "ja": "きつね！"
+      },
+      "level": 1
+    },
+    {
+      "id": "rabbit",
+      "a": {
+        "type": "image",
+        "src": "art/forest/rabbit.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/rabbit.svg"
+      },
+      "say": {
+        "en": "Rabbit!",
+        "zh": "兔子！",
+        "ja": "うさぎ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "frog",
+      "a": {
+        "type": "image",
+        "src": "art/forest/frog.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/frog.svg"
+      },
+      "say": {
+        "en": "Frog!",
+        "zh": "青蛙！",
+        "ja": "かえる！"
+      },
+      "level": 1
+    },
+    {
+      "id": "mushroom",
+      "a": {
+        "type": "image",
+        "src": "art/forest/mushroom.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/mushroom.svg"
+      },
+      "say": {
+        "en": "Mushroom!",
+        "zh": "香菇！",
+        "ja": "きのこ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "squirrel",
+      "a": {
+        "type": "image",
+        "src": "art/forest/squirrel.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/squirrel.svg"
+      },
+      "say": {
+        "en": "Squirrel!",
+        "zh": "松鼠！",
+        "ja": "りす！"
+      },
+      "level": 2
+    },
+    {
+      "id": "deer",
+      "a": {
+        "type": "image",
+        "src": "art/forest/deer.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/deer.svg"
+      },
+      "say": {
+        "en": "Deer!",
+        "zh": "鹿！",
+        "ja": "しか！"
+      },
+      "level": 2
+    },
+    {
+      "id": "ladybug",
+      "a": {
+        "type": "image",
+        "src": "art/forest/ladybug.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/ladybug.svg"
+      },
+      "say": {
+        "en": "Ladybug!",
+        "zh": "瓢蟲！",
+        "ja": "てんとうむし！"
+      },
+      "level": 2
+    },
+    {
+      "id": "butterfly",
+      "a": {
+        "type": "image",
+        "src": "art/forest/butterfly.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/butterfly.svg"
+      },
+      "say": {
+        "en": "Butterfly!",
+        "zh": "蝴蝶！",
+        "ja": "ちょうちょ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "acorn",
+      "a": {
+        "type": "image",
+        "src": "art/forest/acorn.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/acorn.svg"
+      },
+      "say": {
+        "en": "Acorn!",
+        "zh": "橡實！",
+        "ja": "どんぐり！"
+      },
+      "level": 2
+    },
+    {
+      "id": "pinecone",
+      "a": {
+        "type": "image",
+        "src": "art/forest/pinecone.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/forest/pinecone.svg"
+      },
+      "say": {
+        "en": "Pinecone!",
+        "zh": "松果！",
+        "ja": "まつぼっくり！"
+      },
+      "level": 2
+    }
+  ]
+}

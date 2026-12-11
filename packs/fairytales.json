@@ -1,0 +1,189 @@
+{
+  "id": "fairytales",
+  "title": {
+    "en": "Fairy Tales",
+    "zh": "童話故事",
+    "ja": "むかしばなし"
+  },
+  "icon": "👑",
+  "color": "#E86AA6",
+  "motif": "stars",
+  "scene": "art/scenes/fairytales.svg",
+  "langs": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "threepigs",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/threepigs.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/threepigs.svg"
+      },
+      "say": {
+        "en": "Three little pigs!",
+        "zh": "三隻小豬！",
+        "ja": "さんびきのこぶた！"
+      },
+      "level": 1
+    },
+    {
+      "id": "wolf",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/wolf.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/wolf.svg"
+      },
+      "say": {
+        "en": "Big bad wolf!",
+        "zh": "大野狼！",
+        "ja": "おおかみ！"
+      },
+      "level": 1
+    },
+    {
+      "id": "redhood",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/redhood.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/redhood.svg"
+      },
+      "say": {
+        "en": "Little Red Riding Hood!",
+        "zh": "小紅帽！",
+        "ja": "あかずきん！"
+      },
+      "level": 1
+    },
+    {
+      "id": "gingerbread",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/gingerbread.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/gingerbread.svg"
+      },
+      "say": {
+        "en": "Gingerbread man!",
+        "zh": "薑餅人！",
+        "ja": "ジンジャーブレッドマン！"
+      },
+      "level": 1
+    },
+    {
+      "id": "frogprince",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/frogprince.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/frogprince.svg"
+      },
+      "say": {
+        "en": "Frog prince!",
+        "zh": "青蛙王子！",
+        "ja": "かえるのおうじさま！"
+      },
+      "level": 1
+    },
+    {
+      "id": "goldilocks",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/goldilocks.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/goldilocks.svg"
+      },
+      "say": {
+        "en": "Goldilocks!",
+        "zh": "金髮女孩！",
+        "ja": "きんぱつのおんなのこ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "threebears",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/threebears.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/threebears.svg"
+      },
+      "say": {
+        "en": "Three bears!",
+        "zh": "三隻熊！",
+        "ja": "さんびきのくま！"
+      },
+      "level": 2
+    },
+    {
+      "id": "glassslipper",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/glassslipper.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/glassslipper.svg"
+      },
+      "say": {
+        "en": "Glass slipper!",
+        "zh": "玻璃鞋！",
+        "ja": "ガラスのくつ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "pumpkincoach",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/pumpkincoach.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/pumpkincoach.svg"
+      },
+      "say": {
+        "en": "Pumpkin coach!",
+        "zh": "南瓜馬車！",
+        "ja": "かぼちゃのばしゃ！"
+      },
+      "level": 2
+    },
+    {
+      "id": "magiclamp",
+      "a": {
+        "type": "image",
+        "src": "art/fairytales/magiclamp.svg"
+      },
+      "b": {
+        "type": "image",
+        "src": "art/fairytales/magiclamp.svg"
+      },
+      "say": {
+        "en": "Magic lamp!",
+        "zh": "神燈！",
+        "ja": "まほうのランプ！"
+      },
+      "level": 2
+    }
+  ]
+}
