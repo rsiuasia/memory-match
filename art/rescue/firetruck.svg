@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="l60" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B5E"/><stop offset="1" stop-color="#D93A2E"/></linearGradient><linearGradient id="l61" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B5E"/><stop offset="1" stop-color="#D93A2E"/></linearGradient></defs><ellipse cx="100" cy="160" rx="78" ry="8" fill="#3A3350" opacity=".13"/>
+<rect x="24" y="84" width="112" height="58" rx="12" fill="url(#l60)"/>
+      <path d="M134 96 L160 96 Q176 98 178 118 L178 142 L134 142Z" fill="url(#l61)"/>
+      <rect x="140" y="102" width="30" height="22" rx="6" fill="#CFE8FF"/><path d="M144 120 L156.5 106" stroke="#fff" stroke-width="4" opacity=".7" stroke-linecap="round"/>
+      <rect x="24" y="120" width="154" height="8" fill="#fff" opacity=".9"/>
+      <rect x="28" y="66" width="100" height="8" rx="3" fill="#C9C4D8"/><rect x="28" y="78" width="100" height="6" rx="3" fill="#C9C4D8"/>
+      <rect x="36" y="68" width="4" height="14" fill="#B1ABC4"/><rect x="50" y="68" width="4" height="14" fill="#B1ABC4"/><rect x="64" y="68" width="4" height="14" fill="#B1ABC4"/><rect x="78" y="68" width="4" height="14" fill="#B1ABC4"/><rect x="92" y="68" width="4" height="14" fill="#B1ABC4"/><rect x="106" y="68" width="4" height="14" fill="#B1ABC4"/><rect x="120" y="68" width="4" height="14" fill="#B1ABC4"/>
+      <rect x="150" y="84" width="16" height="10" rx="4" fill="#FFC94A"/>
+      <rect x="36" y="92" width="14" height="20" rx="4" fill="#C93228" opacity=".55"/><rect x="56" y="92" width="14" height="20" rx="4" fill="#C93228" opacity=".55"/><rect x="76" y="92" width="14" height="20" rx="4" fill="#C93228" opacity=".55"/>
+      <circle cx="52" cy="144" r="14" fill="#4A4560"/><circle cx="52" cy="144" r="6.3" fill="#D9D4E8"/><circle cx="47.8" cy="139.8" r="2.8000000000000003" fill="#fff" opacity=".5"/><circle cx="150" cy="144" r="14" fill="#4A4560"/><circle cx="150" cy="144" r="6.3" fill="#D9D4E8"/><circle cx="145.8" cy="139.8" r="2.8000000000000003" fill="#fff" opacity=".5"/>
+<ellipse cx="50" cy="90" rx="18" ry="4" fill="#fff" opacity="0.45" transform="rotate(0 50 90)"/></svg>

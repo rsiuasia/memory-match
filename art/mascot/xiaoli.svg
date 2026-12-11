@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="r17" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#C99A6E"/><stop offset="1" stop-color="#7A5232"/></radialGradient><radialGradient id="r18" cx="0.45" cy="0.35" r="0.85"><stop offset="0" stop-color="#FFF3E2"/><stop offset="1" stop-color="#F2D2AE"/></radialGradient><linearGradient id="l19" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B5E"/><stop offset="1" stop-color="#D93A2E"/></linearGradient></defs><path d="M24 140 L38.6 146.3 L17.1 135.4 L34.1 118.3 L19.1 99.4 L41.7 91.0 L36.0 67.6 L60.1 69.4 L64.8 45.7 L85.8 57.5 L100.0 38.0 L114.2 57.5 L135.2 45.7 L139.9 69.4 L164.0 67.6 L158.3 91.0 L180.9 99.4 L165.9 118.3 L182.9 135.4 L161.4 146.3 Z" fill="url(#r17)"/>
+    <path d="M58 168 q-4 14 10 14 M142 168 q4 14 -10 14" stroke="#E7C29A" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <ellipse cx="100" cy="128" rx="46" ry="42" fill="url(#r18)"/>
+    <ellipse cx="100" cy="136" rx="6" ry="4.5" fill="#3A3350"/>
+    <path d="M70 92 Q100 76 130 92 Q100 86 70 92Z" fill="#9B6E48"/>
+<g>
+      <ellipse cx="83.5" cy="130.6" rx="7.700000000000001" ry="4.62" fill="#FF9BA8" opacity=".7"/>
+      <ellipse cx="116.5" cy="130.6" rx="7.700000000000001" ry="4.62" fill="#FF9BA8" opacity=".7"/>
+      <ellipse cx="90.1" cy="124" rx="5.06" ry="5.818999999999999" fill="#3A3350"/>
+      <ellipse cx="109.9" cy="124" rx="5.06" ry="5.818999999999999" fill="#3A3350"/>
+      <circle cx="91.86" cy="122.02" r="1.7600000000000002" fill="#fff"/>
+      <circle cx="111.66000000000001" cy="122.02" r="1.7600000000000002" fill="#fff"/>
+      <path d="M94.5 130.6 Q100 136.1 105.5 130.6" stroke="#3A3350" stroke-width="2.64" fill="none" stroke-linecap="round"/>
+    </g>
+<path d="M52 150 Q100 176 148 150 L150 162 Q100 190 50 162Z" fill="url(#l19)"/>
+    <path d="M124 164 L136 196 L150 190 L140 160Z" fill="#E8483B"/><path d="M128 178 h14 M131 186 h14" stroke="#fff" stroke-width="2" opacity=".6"/>
+    <path d="M60 156 q10 6 20 6 M96 168 q12 0 22 -4" stroke="#fff" stroke-width="2.5" fill="none" opacity=".5" stroke-linecap="round"/></svg>

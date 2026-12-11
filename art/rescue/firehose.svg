@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="l74" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B5E"/><stop offset="1" stop-color="#C93228"/></linearGradient><linearGradient id="l75" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#D9A02B"/></linearGradient></defs><ellipse cx="96" cy="164" rx="64" ry="9" fill="#3A3350" opacity=".13"/>
+<ellipse cx="92" cy="110" rx="58" ry="50" fill="none" stroke="url(#l74)" stroke-width="16"/>
+      <ellipse cx="92" cy="110" rx="36" ry="30" fill="none" stroke="#E8483B" stroke-width="14"/>
+      <ellipse cx="92" cy="110" rx="14" ry="11" fill="#D93A2E"/>
+      <path d="M140 136 Q160 150 170 132" stroke="#E8483B" stroke-width="14" fill="none" stroke-linecap="round"/>
+      <path d="M164 122 L184 96 L192 104 L174 130Z" fill="url(#l75)"/>
+      <path d="M186 92 q8 -8 4 -16 M192 98 q10 -4 10 -14" stroke="#9CC4F5" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="70" cy="72" rx="14" ry="5" fill="#fff" opacity="0.5" transform="rotate(-20 70 72)"/></svg>

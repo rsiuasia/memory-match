@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="r77" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#B88A63"/><stop offset="1" stop-color="#7A5232"/></radialGradient><radialGradient id="r78" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#9B6E48"/><stop offset="1" stop-color="#6E4A2C"/></radialGradient><radialGradient id="r79" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#FFF0DC"/><stop offset="1" stop-color="#F2D2AE"/></radialGradient></defs><ellipse cx="100" cy="168" rx="62" ry="10" fill="#3A3350" opacity=".13"/>
+<path d="M36 132 L40 140 L26.589637202030815 120.32975257220842 L48.03847577293367 110.00000000000001 L46.25988462982237 86.2598846298224 L69.99999999999997 88.0384757729337 L80.32975257220843 66.58963720203081 L99.99999999999999 80 L119.67024742779154 66.5896372020308 L129.99999999999997 88.03847577293365 L153.7401153701776 86.25988462982238 L151.96152422706632 110.00000000000003 L173.41036279796919 120.32975257220843 L160 139.99999999999997 Z" fill="url(#r77)"/>
+      <ellipse cx="100" cy="128" rx="58" ry="38" fill="url(#r78)"/>
+      <ellipse cx="112" cy="128" rx="40" ry="32" fill="url(#r79)"/>
+      <circle cx="150" cy="132" r="6" fill="#3A3350"/><circle cx="82" cy="160" r="9" fill="#F2D2AE"/><circle cx="130" cy="162" r="9" fill="#F2D2AE"/>
+      <circle cx="58" cy="152" r="12" fill="#FF6B5E"/><path d="M58 140 q2 -6 6 -6" stroke="#7DBE6A" stroke-width="3" fill="none"/>
+<g>
+      <ellipse cx="98.5" cy="129.4" rx="6.3" ry="3.78" fill="#FF9BA8" opacity=".7"/>
+      <ellipse cx="125.5" cy="129.4" rx="6.3" ry="3.78" fill="#FF9BA8" opacity=".7"/>
+      <ellipse cx="103.9" cy="124" rx="4.14" ry="4.760999999999999" fill="#3A3350"/>
+      <ellipse cx="120.1" cy="124" rx="4.14" ry="4.760999999999999" fill="#3A3350"/>
+      <circle cx="105.34" cy="122.38" r="1.4400000000000002" fill="#fff"/>
+      <circle cx="121.53999999999999" cy="122.38" r="1.4400000000000002" fill="#fff"/>
+      <path d="M107.5 129.4 Q112 133.9 116.5 129.4" stroke="#3A3350" stroke-width="2.16" fill="none" stroke-linecap="round"/>
+    </g></svg>
