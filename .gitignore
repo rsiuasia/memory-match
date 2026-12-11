@@ -1,0 +1,6 @@
+# My Cards exports contain family photos: never commit them.
+mycards/
+*.mycards.json
+
+.DS_Store
+node_modules/
