@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Memory">
+  <meta name="theme-color" content="#2F5FD0">
+  <meta name="description" content="Memory Match — a gentle flip-card pairs game for little ones. Works offline.">
+  <title>Memory Match</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="preload" href="./fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- The painted world: drawn once, only transforms animate. -->
+  <div id="world" aria-hidden="true">
+    <div class="sky"></div>
+    <div class="sunglow"></div>
+    <div class="cloud-layer far">
+      <svg viewBox="0 0 1600 400" preserveAspectRatio="none">
+        <g fill="#fff" opacity=".55">
+          <g transform="translate(120 120)"><ellipse rx="120" ry="38"/><circle cx="-50" cy="-24" r="42"/><circle cx="20" cy="-46" r="56"/><circle cx="80" cy="-20" r="36"/></g>
+          <g transform="translate(620 210)"><ellipse rx="90" ry="28"/><circle cx="-30" cy="-20" r="32"/><circle cx="26" cy="-30" r="40"/></g>
+          <g transform="translate(1100 100)"><ellipse rx="130" ry="36"/><circle cx="-60" cy="-22" r="40"/><circle cx="0" cy="-50" r="58"/><circle cx="64" cy="-26" r="42"/></g>
+          <g transform="translate(1460 230)"><ellipse rx="80" ry="24"/><circle cx="-20" cy="-22" r="30"/><circle cx="24" cy="-18" r="26"/></g>
+        </g>
+      </svg>
+      <svg viewBox="0 0 1600 400" preserveAspectRatio="none">
+        <g fill="#fff" opacity=".55">
+          <g transform="translate(120 120)"><ellipse rx="120" ry="38"/><circle cx="-50" cy="-24" r="42"/><circle cx="20" cy="-46" r="56"/><circle cx="80" cy="-20" r="36"/></g>
+          <g transform="translate(620 210)"><ellipse rx="90" ry="28"/><circle cx="-30" cy="-20" r="32"/><circle cx="26" cy="-30" r="40"/></g>
+          <g transform="translate(1100 100)"><ellipse rx="130" ry="36"/><circle cx="-60" cy="-22" r="40"/><circle cx="0" cy="-50" r="58"/><circle cx="64" cy="-26" r="42"/></g>
+          <g transform="translate(1460 230)"><ellipse rx="80" ry="24"/><circle cx="-20" cy="-22" r="30"/><circle cx="24" cy="-18" r="26"/></g>
+        </g>
+      </svg>
+    </div>
+    <div class="cloud-layer near">
+      <svg viewBox="0 0 1600 500" preserveAspectRatio="none">
+        <defs><linearGradient id="cumulus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#DCE8FA"/></linearGradient></defs>
+        <g fill="url(#cumulus)">
+          <g transform="translate(300 300)"><ellipse rx="210" ry="60"/><circle cx="-110" cy="-40" r="80"/><circle cx="-10" cy="-100" r="120"/><circle cx="110" cy="-50" r="90"/><circle cx="40" cy="-170" r="70"/></g>
+          <g transform="translate(1150 330)"><ellipse rx="170" ry="50"/><circle cx="-80" cy="-36" r="66"/><circle cx="20" cy="-80" r="96"/><circle cx="104" cy="-34" r="60"/></g>
+        </g>
+      </svg>
+      <svg viewBox="0 0 1600 500" preserveAspectRatio="none">
+        <g fill="url(#cumulus)">
+          <g transform="translate(300 300)"><ellipse rx="210" ry="60"/><circle cx="-110" cy="-40" r="80"/><circle cx="-10" cy="-100" r="120"/><circle cx="110" cy="-50" r="90"/><circle cx="40" cy="-170" r="70"/></g>
+          <g transform="translate(1150 330)"><ellipse rx="170" ry="50"/><circle cx="-80" cy="-36" r="66"/><circle cx="20" cy="-80" r="96"/><circle cx="104" cy="-34" r="60"/></g>
+        </g>
+      </svg>
+    </div>
+    <svg class="hills" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B4D6C8"/><stop offset="1" stop-color="#9FC7B8"/></linearGradient>
+        <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CBE8AE"/><stop offset="1" stop-color="#A9D48A"/></linearGradient>
+        <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93CC7C"/><stop offset="1" stop-color="#6FB25C"/></linearGradient>
+      </defs>
+      <path d="M0 150 Q150 70 330 130 Q520 190 700 110 Q900 30 1200 140 L1200 300 L0 300Z" fill="url(#hillFar)"/>
+      <path d="M0 200 Q200 130 420 190 Q640 250 860 170 Q1040 110 1200 180 L1200 300 L0 300Z" fill="url(#hillMid)"/>
+      <path d="M0 250 Q260 190 520 240 Q760 285 980 225 Q1100 195 1200 220 L1200 300 L0 300Z" fill="url(#hillNear)"/>
+      <g stroke="#5E9E4C" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7">
+        <path d="M90 262 q4 -12 2 -20 M96 262 q2 -10 8 -16"/><path d="M380 236 q4 -12 2 -20 M386 236 q2 -10 8 -16"/>
+        <path d="M720 268 q4 -12 2 -20 M726 268 q2 -10 8 -16"/><path d="M1060 232 q4 -12 2 -20 M1066 232 q2 -10 8 -16"/>
+      </g>
+      <g>
+        <circle cx="160" cy="248" r="6" fill="#FF9BA8"/><circle cx="160" cy="248" r="2.4" fill="#FFE59A"/>
+        <circle cx="270" cy="236" r="5" fill="#fff"/><circle cx="270" cy="236" r="2" fill="#FFC94A"/>
+        <circle cx="610" cy="262" r="6" fill="#FFE59A"/><circle cx="610" cy="262" r="2.4" fill="#FF9A3C"/>
+        <circle cx="880" cy="244" r="5" fill="#B79CF2"/><circle cx="880" cy="244" r="2" fill="#fff"/>
+        <circle cx="1130" cy="228" r="6" fill="#fff"/><circle cx="1130" cy="228" r="2.4" fill="#FFC94A"/>
+        <circle cx="470" cy="252" r="4" fill="#FF7A6B"/><circle cx="990" cy="250" r="4" fill="#FF9BA8"/>
+      </g>
+    </svg>
+    <img id="scene" class="scene" alt="" hidden>
+    <div class="leaves"><i></i><i></i><i></i><i></i></div>
+    <div class="grain"></div>
+  </div>
+
+  <main id="app" aria-live="polite"></main>
+  <div id="fx" aria-hidden="true"></div>
+  <button id="mascot" aria-label="Xiao Li" data-mode="idle">
+    <span class="mascot-cloud"></span>
+    <img alt="" draggable="false">
+  </button>
+
+  <noscript><p style="padding:2em;font:20px sans-serif">Memory Match needs JavaScript turned on.</p></noscript>
+  <script src="./game.js"></script>
+</body>
+</html>
